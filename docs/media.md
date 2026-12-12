@@ -409,7 +409,7 @@ clip's own, apart from the note's.
 
 Review notes are not stored in the collection. They are kept beside the
 clip, in a `.qcview` folder, in QCView's own format. Open the same clip in
-[QCView](https://qcview.com) and you see the same notes and drawings;
+[QCView](https://qcview.app) and you see the same notes and drawings;
 notes written there show up in minNotes. Anyone who has the clip and that
 folder has the notes.
 

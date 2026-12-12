@@ -25,7 +25,7 @@ meantime.
 One `.mnd` file holds the whole tree. Make notes, folders and canvases in the
 sidebar, rename them, and search the collection from the sidebar's field. See [Collections, Notes & Folders](collections.md).
 
-### Saving that suits shared storage
+### Saving on shared storage
 Every edit is kept on your machine at once. **Save** publishes your work to
 the document; if someone else saved since you opened it, the two versions are
 merged block by block, and a paragraph you both changed is kept twice instead
@@ -42,7 +42,7 @@ columns.
 ### Media and review
 Pictures, videos, PDFs and files sit in the note as blocks. A video plays in
 its block; you write notes on frames and draw on them, and those notes are
-shared with [QCView](https://qcview.com). A PDF is paged in its block, its
+shared with [QCView](https://qcview.app). A PDF is paged in its block, its
 text can be selected, and you can draw on its pages. See
 [Media & Drawing](media.md).
 

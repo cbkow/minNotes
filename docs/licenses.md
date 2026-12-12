@@ -74,5 +74,5 @@ if a crate carries a licence outside the accepted list.
 ## Shared with QCView
 
 The notes and drawings you make on a video are kept in the format of
-[QCView](https://qcview.com), beside the video, so the two applications read
+[QCView](https://qcview.app), beside the video, so the two applications read
 each other's review notes.
