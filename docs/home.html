@@ -1,0 +1,145 @@
+---
+# The site's home page. Everything shown on it is in this front matter; the frame is _layouts/landing.html and the
+# styling assets/landing/landing.css. A line of text may use Markdown bold and `code`.
+#
+# This is an .html file on purpose: the User Guide inside minNotes is a copy of this folder's .md pages, and this
+# page is no part of the manual. The manual's first page is index.md, at /manual/.
+#
+# `version` is shown twice and is part of the macOS download's address: the feed script sets it at each release.
+layout: landing
+title: minNotes
+head_title: "minNotes: a notes application for people who work with footage"
+description: "minNotes is a notes application for macOS and Windows. A collection is one file of notes, folders and canvases, with pictures, PDFs and videos you can play, write timed notes on and draw on."
+permalink: /
+nav_exclude: true
+search_exclude: true
+
+version: "3.0.4"
+logo: /images/landing/minnotes-mark.png
+logo_text: minNotes
+favicon: /images/minnotes-logo.png
+manual_url: /manual/
+
+hero:
+  title: "A notes application for people who work with footage."
+  sub: "A collection is one file that holds notes, folders and canvases. A note is made of blocks: text, lists, tables, code, pictures, PDFs and videos you can play, write timed notes on and draw on."
+  fine: "Free and open source (GPL). macOS 13 or later on Apple silicon · Windows from the Microsoft Store · [Installation notes](/installation/)"
+  image: /images/landing/mn3-home.jpg
+  width: 2000
+  height: 1250
+  alt: "The Welcome note of a collection, with the sidebar's tree on the left"
+
+download:
+  mac: "https://github.com/cbkow/minNotes/releases/download/vVERSION/minNotes-VERSION-macOS.dmg"
+  windows: "https://apps.microsoft.com/detail/9P2S2W9TLL9D"
+  text: "Free software under the GPL. Updates come through the app on macOS and through the Microsoft Store on Windows."
+  mac_requirements: "macOS 13 or later, on a Mac with Apple silicon."
+  windows_requirements: "From the Microsoft Store, which also keeps it up to date."
+
+formats: ["TEXT", "LISTS", "TABLES", "CODE", "PICTURES", "VIDEO", "PDF", "FILES", "CANVASES"]
+
+features:
+  - id: media
+    label: "Media"
+    title: "Media and review"
+    text: "Pictures, videos, PDFs and files sit in the note as blocks."
+    points:
+      - "**A video plays in its block**, with notes written on its frames"
+      - "**Draw** on video frames, pictures and PDF pages"
+      - "**A PDF is paged in its block**, and its text can be selected"
+    link: /media/
+    link_text: "Media and drawing in the manual"
+    image: /images/landing/mn3-video-notes.jpg
+    width: 2000
+    height: 1250
+    alt: "A video with its review notes"
+
+  - id: writing
+    label: "Writing"
+    title: "Writing and tables"
+    text: "Notes are made of blocks, and Markdown typed as you go is converted."
+    points:
+      - "**Headings, lists, task lists, quotes, columns** and dividers"
+      - "**Code blocks** colored by language"
+      - "**Tables** with text, choice, checkmark and timecode columns"
+      - "**A table shown as a board** by one of its choice columns"
+    link: /editing/
+    link_text: "Editing in the manual"
+    image: /images/landing/mn3-table-board.jpg
+    width: 2000
+    height: 1415
+    alt: "The Schedule table shown as a board by its Status column"
+
+  - id: canvas
+    label: "Canvas"
+    title: "Canvases"
+    text: "A free surface for pictures, videos, PDFs, files and the collection's own notes as cards."
+    points:
+      - "**Frames**, a pen and shapes"
+      - "**Notes as cards**, edited in place"
+      - "**Export** as HTML or a PNG poster"
+    link: /canvas/
+    link_text: "The canvas in the manual"
+    image: /images/landing/mn3-canvas-overview.jpg
+    width: 2000
+    height: 1250
+    alt: "A canvas of reference pictures"
+
+  - id: saving
+    label: "Saving"
+    title: "Saving that suits shared storage"
+    text: "A collection is one `.mnd` file, on a local disk or on a share."
+    points:
+      - "**Every edit is kept on your machine** at once"
+      - "**Save publishes** your work to the document"
+      - "**Merged block by block** with what a colleague saved in the meantime"
+    link: /saving/
+    link_text: "Saving in the manual"
+    image: /images/landing/mn3-unsaved-dot-and-readout.jpg
+    width: 2000
+    height: 1250
+    alt: "A changed note marked with a dot in the tree, and the footer's readout"
+
+  - id: sharing
+    label: "Sharing"
+    title: "Handing work to others"
+    text: "A note, a choice of notes or the whole collection, as pages for a browser."
+    points:
+      - "**Web Folder**: a list of the notes, a search, videos that play, an optional password"
+      - "**Export** a note as HTML, Markdown, Word or PDF"
+      - "**Collect Media and Packages** gather a collection and its files into one place, or one file"
+    link: /web-folder/
+    link_text: "Web Folder in the manual"
+    image: /images/landing/mn3-web-folder-video.jpg
+    width: 2000
+    height: 1250
+    alt: "A video in a web folder"
+
+more:
+  label: "More"
+  title: "Other features"
+  cards:
+    - title: "Collections"
+      text: "One file holds notes, folders and canvases in a sidebar tree."
+    - title: "Search"
+      text: "Search the whole collection from the sidebar's field, and find and replace in a note."
+    - title: "Import"
+      text: "Markdown, web pages, text, source code, CSV and TSV, Word, Excel and OpenDocument files."
+    - title: "Text styling"
+      text: "Text colors, backgrounds, links and choice chips."
+    - title: "Reading and editing"
+      text: "A collection you open starts in reading. `Ctrl` `R` to edit."
+    - title: "User Guide"
+      text: "The manual is inside the application, at the foot of the sidebar."
+    - title: "Recovery"
+      text: "Work not yet saved is kept on your machine and offered back after a crash."
+    - title: "Privacy"
+      text: "No accounts, and no usage data sent."
+
+footer:
+  - { text: "Manual", url: /manual/ }
+  - { text: "Shortcuts", url: /shortcuts/ }
+  - { text: "Privacy", url: /privacy/ }
+  - { text: "Licenses", url: /licenses/ }
+  - { text: "GitHub", url: "https://github.com/cbkow/minNotes" }
+---
