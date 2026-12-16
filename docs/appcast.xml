@@ -8,6 +8,26 @@
     <language>en</language>
     <!-- @@APPCAST_INSERT@@ -->
     <item>
+      <title>Version 3.0.6</title>
+      <link>https://minnotes.app/</link>
+      <sparkle:version>3.0.6</sparkle:version>
+      <sparkle:shortVersionString>3.0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+  <li>Wide-gamut video: colors outside Rec.709 now reach the display while a clip plays in a note or on a canvas. P3 and
+      Rec.2020 video was held inside Rec.709 before, so it looked less saturated than it is on a wide-gamut screen.
+      Rec.709 video looks the same as before, and so do exports.</li>
+</ul>
+      ]]></description>
+      <pubDate>Wed, 16 Dec 2026 10:02:45 -0500</pubDate>
+      <enclosure
+        url="https://github.com/cbkow/minNotes/releases/download/v3.0.6/minNotes-3.0.6-macOS.dmg"
+        sparkle:edSignature="v1F+NpuudzWdlzS5rNYEeal9xYwYRwSVr+27iq9gUZ8anRuEm63T0WoU+T8LMsVI7RyI+eCEkzmgmMN87WVGBA=="
+        length="41397849"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 3.0.5</title>
       <link>https://minnotes.app/</link>
       <sparkle:version>3.0.5</sparkle:version>
